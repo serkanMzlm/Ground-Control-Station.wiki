@@ -1,17 +1,70 @@
-# Welcome to the Ground-Control-Station wiki!
+## Project Purpose
+This project aims to develop a modern, extensible, and multi-protocol Ground Control Interface for remote control and monitoring of robotic systems.
 
-The joystick interface is developed using Qt. This interface communicates with ROS2, publishing the buttons pressed simultaneously. Additionally, the circular object located at the top of the screen can be held and moved, and this movement is shared with ROS2, updating the position of the object.
+Initially designed as a simple joystick-based control interface, the project has evolved into an integrated platform that consolidates:
 
-**Note:** New features are being added to the main branch, it is still being worked on, please download the v1.0 branch.
+- Robot control
+- Telemetry monitoring
+- Camera visualization
+- Hardware communication
 
-### System Requirements
-- **OS:** Ubuntu 22.04 (Jammy Jellyfish)
-- **QT Version:** 6
+### Core objectives
+- Enable centralized control of robots and autonomous systems
+- Provide real-time telemetry, sensor, and camera data to operators
+- Support scalable integration with multiple communication protocols and hardware
+- Deliver a modern, clean, and operationally reliable user experience
+
+## Project Evolution and Versioning
+### v1.0 – Basic Joystick Interface
+
+This version serves as the initial functional baseline of the project.
+
+- Qt-based graphical interface
+- ROS2 integration
+- Publishing button and analog joystick inputs via ROS2 topics
+- Proof-of-concept level functionality
+
+[qt_joy.webm](https://github.com/serkanMzlm/QT-ROS2-Joystick/assets/74418302/1093c2bf-77d2-40e3-9b08-3631efae21ea)
+
+### v2.0 – GUI Enhancement Attempt (Discontinued)
+
+This version was intentionally discontinued in favor of a more comprehensive architectural redesign.
+
+- Improved and more modern UI design
+- Additional panels and layout components
+- GUI-only development
+- Communication and system integration not completed
+
+[Screencast from 09-01-2025 21:21:28.webm](https://github.com/user-attachments/assets/9cb52734-c413-42d4-ae94-59be2bc1b3ea)
+
+### v3.0 – Integrated Ground Control System (Current)
+
+With v3.0, the project transitions into a full-featured control and monitoring platform rather than a standalone joystick application.
+
+Key capabilities:
+- Modern, modular Qt-based interface
+- Simultaneous ROS2 and MAVLink support
+- Manual and joystick-based robot control
+- Visualization of incoming robot data:
+- Telemetry
+- Sensor and status information
+- Built-in camera display
+- Automated USB-based communication with supported control boards
+- Extensible protocol and hardware architecture
+- This version is designed with operational deployment and future scalability in mind.
+
+Coming soon...
+
+## System Requirements
+- **Operating System:** Ubuntu 22.04 LTS (Jammy Jellyfish)
+- **Qt Version:** 6.8
 - **ROS2:** Humble Hawksbill
----
-**Note:** Different button effects were added to simulate button presses.
+- **MAVLink:** MAVLink C libraries are required on the system
 
-### Problems & Solutions
+
+**Note:** Development, testing, and integration have been validated exclusively on this version.
+
+## Problems & Solutions
 
 1. It fails to detect the ROS2 libraries:
     - Launch the QT Creator application from the terminal
@@ -20,10 +73,3 @@ The joystick interface is developed using Qt. This interface communicates with R
     - ROS2 launches for Linux should be initiated via the command prompt (cmd).
 
 
-[qt_joy.webm](https://github.com/serkanMzlm/QT-ROS2-Joystick/assets/74418302/1093c2bf-77d2-40e3-9b08-3631efae21ea)
-
-
-
-## NEW 
-
-[Screencast from 09-01-2025 21:21:28.webm](https://github.com/user-attachments/assets/9cb52734-c413-42d4-ae94-59be2bc1b3ea)
