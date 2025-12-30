@@ -1,4 +1,3 @@
-## Project Purpose
 This project aims to develop a modern, extensible, and multi-protocol Ground Control Interface for remote control and monitoring of robotic systems.
 
 Initially designed as a simple joystick-based control interface, the project has evolved into an integrated platform that consolidates:
@@ -19,7 +18,7 @@ For feature requests, improvement suggestions, or issues related to the project,
 - Support scalable integration with multiple communication protocols and hardware
 - Deliver a modern, clean, and operationally reliable user experience
 
-### **v1.0 - Basic Joystick Interface** 
+## **v1.0 - Basic Joystick Interface** 
 
 This version serves as the initial functional baseline of the project.
 
@@ -30,7 +29,7 @@ This version serves as the initial functional baseline of the project.
 - Publishing button and analog joystick inputs via ROS2 topics
 - Proof-of-concept level functionality
 
-### **v2.0 - GUI Enhancement Attempt (Discontinued)** 
+## **v2.0 - GUI Enhancement Attempt (Discontinued)** 
 
 This version was intentionally discontinued in favor of a more comprehensive architectural redesign.
 
@@ -41,7 +40,7 @@ This version was intentionally discontinued in favor of a more comprehensive arc
 - GUI-only development
 - Communication and system integration not completed
 
-### **v3.0 – Integrated Ground Control System (Current)** 
+## **v3.0 – Integrated Ground Control System (Current)** 
 
 With v3.0, the project transitions into a full-featured control and monitoring platform rather than a standalone joystick application. (Coming soon...)
 
