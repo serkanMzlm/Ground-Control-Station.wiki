@@ -8,16 +8,19 @@ Initially designed as a simple joystick-based control interface, the project has
 - Camera visualization
 - Hardware communication
 
-### Core objectives
+The project is designed to serve as a flexible foundation rather than a closed-end product.
+
+For feature requests, improvement suggestions, or issues related to the project, please use the relevant repository [issue or discussion](https://github.com/serkanMzlm/Ground-Control-Station/issues) sections to share your questions and feedback.
+
+**Core objectives:**
+
 - Enable centralized control of robots and autonomous systems
 - Provide real-time telemetry, sensor, and camera data to operators
 - Support scalable integration with multiple communication protocols and hardware
 - Deliver a modern, clean, and operationally reliable user experience
 
 ## Project Evolution and Versioning
-### v1.0 – Basic Joystick Interface
-
-This version serves as the initial functional baseline of the project.
+**v1.0 – Basic Joystick Interface:** This version serves as the initial functional baseline of the project.
 
 - Qt-based graphical interface
 - ROS2 integration
@@ -26,9 +29,7 @@ This version serves as the initial functional baseline of the project.
 
 [qt_joy.webm](https://github.com/serkanMzlm/QT-ROS2-Joystick/assets/74418302/1093c2bf-77d2-40e3-9b08-3631efae21ea)
 
-### v2.0 – GUI Enhancement Attempt (Discontinued)
-
-This version was intentionally discontinued in favor of a more comprehensive architectural redesign.
+**v2.0 – GUI Enhancement Attempt (Discontinued):** This version was intentionally discontinued in favor of a more comprehensive architectural redesign.
 
 - Improved and more modern UI design
 - Additional panels and layout components
@@ -37,11 +38,9 @@ This version was intentionally discontinued in favor of a more comprehensive arc
 
 [Screencast from 09-01-2025 21:21:28.webm](https://github.com/user-attachments/assets/9cb52734-c413-42d4-ae94-59be2bc1b3ea)
 
-### v3.0 – Integrated Ground Control System (Current)
+**v3.0 – Integrated Ground Control System (Current):** With v3.0, the project transitions into a full-featured control and monitoring platform rather than a standalone joystick application. (Coming soon...)
 
-With v3.0, the project transitions into a full-featured control and monitoring platform rather than a standalone joystick application.
-
-Key capabilities:
+**Key capabilities:**
 - Modern, modular Qt-based interface
 - Simultaneous ROS2 and MAVLink support
 - Manual and joystick-based robot control
@@ -53,7 +52,6 @@ Key capabilities:
 - Extensible protocol and hardware architecture
 - This version is designed with operational deployment and future scalability in mind.
 
-Coming soon...
 
 ## System Requirements
 - **Operating System:** Ubuntu 22.04 LTS (Jammy Jellyfish)
